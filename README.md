@@ -1,6 +1,6 @@
 # Hey, I'm Ron! 👋
 
-Computer Science student at Baldwin Wallace University, graduated in December 2026.
+Graduated in December 2026 with a Computer Science degree and buisnes minor at Baldwin Wallace University, 
 
 I enjoy building applications that solve real problems, exploring new technologies, and learning through hands-on projects.
 
